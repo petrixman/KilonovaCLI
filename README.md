@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="docs/icon.svg" alt="KilonovaCLI icon" width="112">
-</p>
-
 <h1 align="center">KilonovaCLI</h1>
 
 <p align="center">
@@ -384,8 +380,6 @@ src/
   index.ts          Public SDK exports
   test/
     kilonova.test.ts Unit & integration tests (mock server + in-memory MCP client)
-docs/
-  icon.svg          Project icon
 ```
 
 ## Privacy
